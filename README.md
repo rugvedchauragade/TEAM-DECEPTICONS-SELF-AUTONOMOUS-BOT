@@ -1,5 +1,5 @@
 # 🤖 DAVIDPUTRA — Self-Balancing Pick & Drop Robot
-**Team Decepticons | Kalpataru Innovation Competition**
+**Team Decepticons | Kalpataru Competition**
 
 An autonomous, two-wheeled self-balancing inverted-pendulum robot equipped with a 2-DOF robotic arm and gripper[cite: 1, 3]. Powered by an **ESP32** running a dual-core FreeRTOS architecture, **DAVIDPUTRA** maintains dynamic equilibrium at 200 Hz while hosting a live mobile web dashboard for wireless driving, automated pick-and-place sequences, and real-time PID tuning saved directly to non-volatile flash memory[cite: 1].
 
